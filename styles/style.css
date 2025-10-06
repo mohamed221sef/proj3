@@ -1,0 +1,120 @@
+.heroimage {
+  height: 100vh;
+  object-fit: cover;
+}
+.centering {
+  /* margin-top: 50%; */
+  /* transform: translateY(-50%); */
+  position: fixed;
+  top: 50%;
+  right: 1%;
+  transform: translateY(-50%);
+  height: 50%;
+  z-index: 10;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.267);
+  z-index: 0;
+}
+.cardd{
+    transition: scale 500ms ease-in-out;
+}
+.cardd:hover {
+  scale: 0.9;
+  /* transition: transform 300ms; */
+}
+.stylishimg{
+   clip-path: polygon(0 0, 100% 0%, 90% 100%, 0% 100%);
+}
+.textcontent {
+  overflow-y: auto;
+  padding: 1rem;
+  color: white; /* white text for better contrast on red */
+}
+.bttn{
+  opacity: .2;
+  transition: opacity 900ms;
+}
+.bttn:hover{
+  opacity: 1;
+}
+.progress{
+  height: 10px !important;
+}
+.progresss{
+  animation: pro 1s forwards;
+  height: 10px !important;
+}
+@keyframes pro {
+  from{
+    width:0;
+  }
+  to{
+    width: 100%;
+  }
+}
+.color{
+  color: white!important;
+}
+.background{
+  background-color: rgb(31, 30, 30);
+}
+accordion-button{
+  background-color: rgba(19, 18, 18, 0.664)!important;
+}
+.custom-accordion {
+  background-color: #1f2937; 
+  color: #f9fafb;          
+}
+
+.custom-accordion:not(.collapsed) {
+  background-color: #374151;
+  color: #ffffff;
+} 
+.body-bg{
+  background-color: #3741516b;
+}
+.cardss{
+  position: relative;
+  z-index: 2;
+}
+.cardss{
+  z-index: 2;
+}
+.cardss::before{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  background-color: #3741517e;
+  z-index: -1;
+
+}
+.cardss:hover::before{
+  width: 100%;
+  height: 100%;
+  transition: 900ms;
+}
+.cardss::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  background-color: #3741517e;
+  z-index: -1;
+
+}
+.cardss:hover::after{
+  width: 100%;
+  height: 100%;
+  transition: 900ms;
+}
+.navbar-expand-lg{
+  background-color: #374151 !important;
+}
